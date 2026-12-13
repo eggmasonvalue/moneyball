@@ -1,6 +1,6 @@
-# thin-frontier-orchestration
+# moneyball
 
-An [Agent Skill](https://agentskills.io) that nudges a frontier coding agent into a **thin-frontier** orchestration posture: delegating heavy exploration, implementation, critique, and iteration to abundant [`pi`](https://pi.dev) workers through curated vantage points and peer coordination rather than conventional hub-and-spoke micromanagement.
+An [Agent Skill](https://agentskills.io) that nudges a frontier coding agent into a **thin-frontier** swarm posture: recreating frontier-grade results *in the aggregate* by fielding abundant [`pi`](https://pi.dev) workers with distinct curated vantage points and continuous peer-to-peer convergence — avoiding both vertical-slice soloists and hub-and-spoke micromanagement.
 
 Pairs with [`orchestrate-pi`](https://github.com/eggmasonvalue/orchestrate-pi) for all `pi` CLI invocation mechanics. Ships with `disable-model-invocation: true` so it stays user-invoked with zero background context load.
 
@@ -9,7 +9,7 @@ Pairs with [`orchestrate-pi`](https://github.com/eggmasonvalue/orchestrate-pi) f
 Install globally for Antigravity CLI:
 
 ```bash
-npx skills add eggmasonvalue/thin-frontier-orchestration -g -a antigravity-cli
+npx skills add eggmasonvalue/moneyball -g -a antigravity-cli
 ```
 
 Requires [`orchestrate-pi`](https://github.com/eggmasonvalue/orchestrate-pi) and [`pi`](https://pi.dev) on `PATH`.
